@@ -6,6 +6,8 @@
 
 Español | [English](README.en.md)
 
+Este documento forma parte de mi sistema de trabajo como desarrollador web independiente. Mi página: [germandev-phi.vercel.app](https://germandev-phi.vercel.app/)
+
 ## 1. Propósito
 
 Client Driven Development (CDD) es una metodología de trabajo para desarrolladores independientes que integra investigación, análisis de negocios, definición de productos digitales, diseño y desarrollo.

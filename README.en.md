@@ -8,6 +8,8 @@
 
 *English translation of the original Spanish document ([README.md](README.md)).*
 
+This document is part of my working system as an independent web developer. My website: [germandev-phi.vercel.app](https://germandev-phi.vercel.app/)
+
 ## 1. Purpose
 
 Client Driven Development (CDD) is a working methodology for independent developers that integrates research, business analysis, the definition of digital products, design and development.
